@@ -1,0 +1,2 @@
+timestamp_utc,endpoint,filename,content_type,status,top1_class,top1_confidence,inference_time_ms
+2026-06-09T01:44:07.306474+00:00,/classify-image,Ảnh chụp màn hình 2026-05-16 003756.bmp,image/bmp,ok,hair spray,0.311812,8.626
